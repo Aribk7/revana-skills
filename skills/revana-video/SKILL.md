@@ -1,6 +1,6 @@
 ---
 name: revana-video
-description: Make AI videos through the Revana API (api.revana.si) - Seedance 2.5, Veo 3.1, Kling, Wan, Hailuo, MiniMax, Grok Imagine, Vidu, PixVerse and 70+ more video models on one API key. Use when the user asks to make, render or generate a video, clip or animation, "make a video with seedance", "seedance 2.5 api", "veo 3 api", "kling api", "animate this image", "image to video", "text to video", wants a cheap video generation API, or asks to replace kie.ai, fal or Replicate for video.
+description: Make AI videos through the Revana API (api.revana.si) - Seedance 2.5, Veo 3.1, Kling, Wan, Hailuo, MiniMax, Grok Imagine, Vidu, PixVerse and 70+ more video models on one API key. Use when the user asks to make, render or generate a video, clip or animation, "make a video with seedance", "seedance 2.5 api", "veo 3 api", "kling api", "animate this image", "image to video", "text to video", wants a cheap video generation API, or asks to replace fal or Replicate for video.
 ---
 
 # Revana video: Seedance, Veo, Kling, Wan, Hailuo on one key
