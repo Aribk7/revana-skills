@@ -1,6 +1,6 @@
 ---
 name: revana-image
-description: Make or edit AI images through the Revana API (api.revana.si) - Nano Banana Pro, Nano Banana 2, GPT Image 2, Flux 2 and 3, Seedream, Imagen 4, Midjourney, Ideogram, Qwen Image and 40+ more image models on one API key. Use when the user asks to generate, draw, render or edit a picture, photo, product shot, thumbnail or logo with AI, "nano banana pro api", "gpt image api", "flux api", "edit this photo with AI", wants cheap image generation in code, or asks to replace kie.ai, fal or Replicate for images.
+description: Make or edit AI images through the Revana API (api.revana.si) - Nano Banana Pro, Nano Banana 2, GPT Image 2, Flux 2 and 3, Seedream, Imagen 4, Midjourney, Ideogram, Qwen Image and 40+ more image models on one API key. Use when the user asks to generate, draw, render or edit a picture, photo, product shot, thumbnail or logo with AI, "nano banana pro api", "gpt image api", "flux api", "edit this photo with AI", wants cheap image generation in code, or asks to replace fal or Replicate for images.
 ---
 
 # Revana image: Nano Banana Pro, GPT Image, Flux on one key

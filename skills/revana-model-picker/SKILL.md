@@ -1,6 +1,6 @@
 ---
 name: revana-model-picker
-description: Find the cheapest AI model for a job from Revana's live price list (GET https://api.revana.si/v1/models, no key needed) - video, image, music and 90+ chat LLMs. Use when the user asks "cheapest veo api", "cheapest seedance api", "what's the cheapest text to video model", "compare kling vs veo price", "how much does a 10 second video cost", "cheapest image generation api", "cheaper than kie.ai / fal / replicate", or wants a model recommendation that fits a budget.
+description: Find the cheapest AI model for a job from Revana's live price list (GET https://api.revana.si/v1/models, no key needed) - video, image, music and 90+ chat LLMs. Use when the user asks "cheapest veo api", "cheapest seedance api", "what's the cheapest text to video model", "compare kling vs veo price", "how much does a 10 second video cost", "cheapest image generation api", "cheaper than fal / replicate", or wants a model recommendation that fits a budget.
 ---
 
 # Revana model picker: the cheapest model for the job, from live prices
